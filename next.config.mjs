@@ -25,6 +25,13 @@ const nextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   reactCompiler: true,
   reactStrictMode: true,
+  // Help and privacy page for the Flip-a-Potamus iPhone game. The App Store links to it.
+  rewrites: async () => [
+    {
+      source: "/flip-a-potamus",
+      destination: "/flip-a-potamus/index.html",
+    },
+  ],
 };
 
 export default withMDX(nextConfig);
