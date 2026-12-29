@@ -2,57 +2,79 @@
 <html lang="en-GB"><head><meta charset="utf-8"><title>Colourful Memory help and privacy</title>
 <meta name="description" content="Help with the iPhone and iPad game Colourful Memory, and its privacy policy.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#007aff">
+<meta name="theme-color" content="#1f6fb2">
 <link rel="icon" href="/colourful-memory/icon.png">
 <link rel="apple-touch-icon" href="/colourful-memory/icon.png">
 <style>
 @font-face{font-family:Patrick Hand;src:url(/colourful-memory/PatrickHand.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Nunito;font-weight:200 1000;src:url(/colourful-memory/Nunito.woff2) format("woff2");font-display:swap}
-:root{--ink:#10202e;--blue:#007aff;--deep:#0a4f9e}
+:root{color-scheme:light dark;--table:#1f6fb2;--ink:#22303b}
+@media(prefers-color-scheme:dark){:root{--table:#154c7c}}
 *{box-sizing:border-box;min-width:0}
-html{background:#fff;-webkit-text-size-adjust:100%}
+html{background:var(--table);-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);font:500 18px/1.6 Nunito,"Trebuchet MS",sans-serif}
-.in{max-width:1120px;margin:auto;padding:0 32px}
-h1,h2,h3,nav{font-family:"Patrick Hand","Chalkboard SE","Comic Sans MS",cursive;font-weight:400}
-header{background:var(--blue);color:#fff}
-header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:center;padding-top:56px;padding-bottom:56px}
-h1{margin:0;font-size:clamp(64px,9.4vw,124px);line-height:.88}
-nav{display:flex;gap:14px;margin-top:36px;font-size:26px;line-height:1}
-nav a{color:var(--ink);background:#fff;text-decoration:none;padding:13px 28px 15px;border:2px solid var(--ink);border-radius:3px}
-nav a:hover{background:var(--ink);color:#fff}
-.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#fff;padding:18px;border-radius:4px}
-.board i{aspect-ratio:4/5;border:2px solid var(--ink);border-radius:3px}
-.r{background:#c0392b}.g{background:#27ae60}.b{background:#2980b9}.p{background:#9b59b6}.o{background:#e67e22}
-section{padding:60px 0 72px}
-#privacy{background:var(--deep);color:#fff}
+h1,h2,h3,nav,.key{font-family:"Patrick Hand","Chalkboard SE","Comic Sans MS",cursive;font-weight:400}
+header{position:relative;overflow-x:clip;color:#fff;height:clamp(520px,46vw,640px)}
+.in{position:relative;max-width:1120px;height:100%;margin:auto;padding:0 32px;display:flex;flex-direction:column;justify-content:center}
+h1{margin:0;font-size:clamp(72px,9.6vw,128px);line-height:.95}
+nav{width:300px;margin-top:34px;font-size:29px;line-height:1}
+nav a{display:block;color:var(--ink);text-decoration:none;filter:drop-shadow(0 4px 0 #0b2a444d);rotate:-1deg}
+nav a+a{margin-top:18px;rotate:.8deg}
+nav span{display:block;padding:15px 22px 17px;background:#fff;clip-path:polygon(2px 3px,34% 0,71% 2.5px,calc(100% - 2px) .5px,100% 48%,calc(100% - 3px) calc(100% - 2px),58% 100%,22% calc(100% - 3px),0 100%,2.5px 52%)}
+nav a:hover,nav a:active{translate:0 3px;filter:drop-shadow(0 1px 0 #0b2a444d)}
+.s{position:absolute;overflow:visible}
+.s1{width:430px;left:calc(50% + 250px);top:-30px;rotate:16deg}
+.s2{width:270px;left:calc(50% + 90px);top:-70px;rotate:-13deg}
+.s3{width:215px;left:calc(50% + 125px);top:40%}
+.s4{width:290px;left:calc(50% + 390px);top:54%;rotate:11deg}
+.s5{width:260px;left:calc(50% + 175px);top:72%;rotate:-8deg}
+main{position:relative;max-width:1120px;margin:auto;padding:12px 32px 72px}
+section{filter:drop-shadow(0 6px 0 #0b2a444d);scroll-margin-top:24px}
+section+section{margin-top:44px}
+.sheet{background:#fff;padding:52px 56px 60px;clip-path:polygon(5px 7px,34% 0,71% 6px,calc(100% - 5px) 1px,100% 48%,calc(100% - 7px) calc(100% - 5px),58% 100%,22% calc(100% - 7px),0 calc(100% - 1px),6px 52%)}
 h2{font-size:clamp(44px,5vw,60px);line-height:1;margin:0 0 28px}
 .date{margin:-12px 0 32px}
 .rows{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 44px}
-h3{font-size:27px;line-height:1.15;margin:0}
+h3{font-size:28px;line-height:1.15;margin:0}
 .rows p{margin:0;max-width:60ch}
-section a{color:inherit;text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
+.hearts{display:block;margin-top:8px}.hearts svg{width:38px;margin-right:5px;overflow:visible}
+.key{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px 14px;font-size:19px;line-height:1.15}
+.key li{width:92px}
+.key div{width:72px;height:72px;padding:6px;border:1.5px solid #8c949b;border-radius:3px 2px 4px 2px;margin-bottom:8px}
+.key svg{display:block;width:100%;overflow:visible}
+.key li:nth-child(1) svg{rotate:-4deg}.key li:nth-child(2) svg{rotate:3deg}.key li:nth-child(3) svg{rotate:5deg}.key li:nth-child(4) svg{rotate:-3deg}.key li:nth-child(5) svg{rotate:4deg}
+section a{color:#0f4a90;text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
 section a:hover{text-decoration-thickness:4px}
-a:focus-visible{outline:4px solid #e67e22;outline-offset:4px}
-@media(max-width:760px){
-.in{padding:0 22px}
-header .in{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:32px;padding-bottom:36px}
-h1{font-size:min(19vw,100px)}
-nav{margin-top:24px}
-.board{max-width:340px;width:100%}.board i{aspect-ratio:1}
-section{padding:44px 0 52px}
+a:focus-visible{outline:4px solid #ee9420;outline-offset:4px}
+@media(max-width:860px){
+header{height:auto}
+.in{padding:min(74vw,440px) 26px 40px}
+h1{font-size:min(17.5vw,104px)}
+nav{width:auto;max-width:420px;margin-top:24px}
+.s1{width:62vw;left:54%;top:-6vw;max-width:380px}
+.s2{width:42vw;left:-12%;top:2vw;max-width:260px}
+.s3{width:31vw;left:31%;top:16vw;max-width:190px}
+.s4{width:42vw;left:66%;top:36vw;max-width:260px}
+.s5{width:40vw;left:4%;top:37vw;max-width:240px}
+main{padding:0 14px 48px}
+.sheet{padding:38px 22px 44px}
+section+section{margin-top:30px}
 .rows{display:block}.rows h3{margin-top:30px}.rows h3:first-child{margin-top:0}.rows p{margin-top:6px}
 }
+@media(min-width:601px) and (max-width:860px){.s1{top:-40px}.s2{top:12px}.s3{top:110px}.s4{top:230px}.s5{top:225px}}
 </style></head><body>
-<header><div class="in"><div><h1>Colourful Memory</h1>
-<nav><a href="#help">Help</a><a href="#privacy">Privacy</a></nav></div>
-<div class="board" role="img" aria-label="The game board: nine tiles in a square, some of them coloured in"><i class="r"></i><i></i><i class="b"></i><i class="p"></i><i class="g"></i><i></i><i></i><i class="o"></i><i class="r"></i></div></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="r"><polygon points="92.4 53.5 88.7 68.5 78.8 81.7 64.3 90.2 48.7 92.9 33.2 89.1 20.6 82.3 10.5 68.3 7.4 54.6 8.9 37.7 16.9 22.8 28.4 12.8 41.6 6.8 57.8 8.5 72.2 13.8 84.8 24.1 91.6 37.6" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="92.4 53.5 88.7 68.5 78.8 81.7 64.3 90.2 48.7 92.9 33.2 89.1 20.6 82.3 10.5 68.3 7.4 54.6 8.9 37.7 16.9 22.8 28.4 12.8 41.6 6.8 57.8 8.5 72.2 13.8 84.8 24.1 91.6 37.6" fill="#89241e" transform="translate(.5 1.5)"/><polygon points="92.4 53.5 88.7 68.5 78.8 81.7 64.3 90.2 48.7 92.9 33.2 89.1 20.6 82.3 10.5 68.3 7.4 54.6 8.9 37.7 16.9 22.8 28.4 12.8 41.6 6.8 57.8 8.5 72.2 13.8 84.8 24.1 91.6 37.6" fill="#c4342c"/></g><g id="g"><polygon points="49 4.4 73.4 45.8 96.6 90.2 49.9 91.6 4.6 89.4 27.4 47.2" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="49 4.4 73.4 45.8 96.6 90.2 49.9 91.6 4.6 89.4 27.4 47.2" fill="#177058" transform="translate(.5 1.5)"/><polygon points="49 4.4 73.4 45.8 96.6 90.2 49.9 91.6 4.6 89.4 27.4 47.2" fill="#22a07f"/></g><g id="b"><polygon points="9.1 11.8 50.5 7.5 92.1 9.2 91.8 50.6 89.2 91 49 92.4 8.6 90.2 9.8 49.6" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="9.1 11.8 50.5 7.5 92.1 9.2 91.8 50.6 89.2 91 49 92.4 8.6 90.2 9.8 49.6" fill="#0a3364" transform="translate(.5 1.5)"/><polygon points="9.1 11.8 50.5 7.5 92.1 9.2 91.8 50.6 89.2 91 49 92.4 8.6 90.2 9.8 49.6" fill="#0f4a90"/></g><g id="p"><polygon points="50.4 4.2 64.9 32.7 97.3 38.8 73.7 61.1 77.8 93.1 50.3 79.1 21.9 92.2 26 61.1 2.3 37.8 34.6 31.9" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="50.4 4.2 64.9 32.7 97.3 38.8 73.7 61.1 77.8 93.1 50.3 79.1 21.9 92.2 26 61.1 2.3 37.8 34.6 31.9" fill="#8961a2" transform="translate(.5 1.5)"/><polygon points="50.4 4.2 64.9 32.7 97.3 38.8 73.7 61.1 77.8 93.1 50.3 79.1 21.9 92.2 26 61.1 2.3 37.8 34.6 31.9" fill="#c48be8"/></g><g id="o"><polygon points="2 27.6 49.2 24.4 96.8 26.8 93.2 44.3 86.1 60.6 74.2 72 57.7 77 41.5 78.1 27.5 70.4 13.3 59.2 5.2 44.4" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="2 27.6 49.2 24.4 96.8 26.8 93.2 44.3 86.1 60.6 74.2 72 57.7 77 41.5 78.1 27.5 70.4 13.3 59.2 5.2 44.4" fill="#a66716" transform="translate(.5 1.5)"/><polygon points="2 27.6 49.2 24.4 96.8 26.8 93.2 44.3 86.1 60.6 74.2 72 57.7 77 41.5 78.1 27.5 70.4 13.3 59.2 5.2 44.4" fill="#ee9420"/></g><g id="h"><polygon points="50 91 28 72 9 50 5 32 12 17 27 10 41 14 50 27 60 13 74 9 89 17 95 33 90 51 71 73" fill="#0b2a44" opacity=".22" transform="translate(2.2 4)"/><polygon points="50 91 28 72 9 50 5 32 12 17 27 10 41 14 50 27 60 13 74 9 89 17 95 33 90 51 71 73" fill="#89241e" transform="translate(.5 1.5)"/><polygon points="50 91 28 72 9 50 5 32 12 17 27 10 41 14 50 27 60 13 74 9 89 17 95 33 90 51 71 73" fill="#c4342c"/></g></defs></svg>
+<header><svg class="s s1" viewBox="0 0 100 100" aria-hidden="true"><use href="#o"/></svg><svg class="s s2" viewBox="0 0 100 100" aria-hidden="true"><use href="#b"/></svg><svg class="s s3" viewBox="0 0 100 100" aria-hidden="true"><use href="#r"/></svg><svg class="s s4" viewBox="0 0 100 100" aria-hidden="true"><use href="#p"/></svg><svg class="s s5" viewBox="0 0 100 100" aria-hidden="true"><use href="#g"/></svg>
+<div class="in"><h1>Colourful<br>Memory</h1>
+<nav><a href="#help"><span>Help</span></a><a href="#privacy"><span>Privacy</span></a></nav></div></header>
 <main>
-<section id="help"><div class="in"><h2>Help</h2><div class="rows">
+<section id="help"><div class="sheet"><h2>Help</h2><div class="rows">
 <h3>Contact me</h3>
 <p>Email <a href="mailto:support@edallonby.com">support@edallonby.com</a> and tell me which iPhone or iPad you have and what went wrong.</p>
 <h3>How to play</h3>
-<p>Memorise the coloured tiles before they go blank, then put the colours back. Each tap on a tile changes it to the next colour, and after the last colour it goes blank again. When every tile is right, you go up a round. Later rounds have more colours and give you less time to look.</p>
-<h3>Hearts and the clock</h3>
+<div><p>Memorise the coloured tiles before they go blank, then put the colours back. Each tap on a tile changes it to the next colour, and after the last colour it goes blank again. When every tile is right, you go up a round. Later rounds have more colours and give you less time to look. Each colour has its own shape, and tapping goes through them in this order:</p>
+<ul class="key"><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#r"/></svg></div>Red circle</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#g"/></svg></div>Green triangle</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b"/></svg></div>Blue square</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#p"/></svg></div>Purple star, from round&nbsp;5</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#o"/></svg></div>Orange half circle, from round&nbsp;15</li></ul></div>
+<h3>Hearts and the clock<span class="hearts"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg></span></h3>
 <p>You have three hearts in each game, and a time limit for putting each pattern back. A wrong colour costs nothing, but running out of time costs a heart, and then you try the same pattern again from blank. The game ends when time runs out and you have no hearts left.</p>
 <h3>Peeking</h3>
 <p>Hold down the peek button, or the hearts at the top, to see the pattern again. A peek costs a heart. When you let go, the tiles you’ve filled in come back and the clock starts again. If you spend your last heart on a peek, the game carries on, but you can’t peek again and it ends if time runs out.</p>
@@ -61,7 +83,7 @@ section{padding:44px 0 52px}
 <h3>My score isn’t on the leaderboard</h3>
 <p>The game sends your score when the game ends or you tap Give Up, so a game you close before then isn’t counted. A Daily Pattern has its own leaderboard, and you need to finish it before midnight UTC. You also need to be signed in to Game Center, which you can do in the Settings app.</p>
 </div></div></section>
-<section id="privacy"><div class="in"><h2>Privacy policy</h2><p class="date">Last updated 29 December 2026</p><div class="rows">
+<section id="privacy"><div class="sheet"><h2>Privacy policy</h2><p class="date">Last updated 29 December 2026</p><div class="rows">
 <h3>What I collect</h3>
 <p>The game has no ads or tracking, and it doesn’t send anything to a server of mine. Your scores go to Apple’s Game Center if you’re signed in, and it sends nothing else unless you share a result.</p>
 <h3>What’s saved on your device</h3>
