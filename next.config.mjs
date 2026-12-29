@@ -26,14 +26,21 @@ const nextConfig = {
   reactCompiler: true,
   reactStrictMode: true,
   // Help and privacy pages for my App Store games. The App Store links to them.
+  redirects: async () => [
+    {
+      source: "/colourful-memory/:path*",
+      destination: "/shape-shuffle/:path*",
+      permanent: true,
+    },
+  ],
   rewrites: async () => [
     {
       source: "/flip-a-potamus",
       destination: "/flip-a-potamus/index.html",
     },
     {
-      source: "/colourful-memory",
-      destination: "/colourful-memory/index.html",
+      source: "/shape-shuffle",
+      destination: "/shape-shuffle/index.html",
     },
   ],
 };
