@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Colourful Memory help and privacy</title>
+<meta name="description" content="Help with the iPhone and iPad game Colourful Memory, and its privacy policy.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#007aff">
+<link rel="icon" href="/colourful-memory/icon.png">
+<link rel="apple-touch-icon" href="/colourful-memory/icon.png">
+<style>
+@font-face{font-family:Patrick Hand;src:url(/colourful-memory/PatrickHand.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;font-weight:200 1000;src:url(/colourful-memory/Nunito.woff2) format("woff2");font-display:swap}
+:root{--ink:#10202e;--blue:#007aff;--deep:#0a4f9e}
+*{box-sizing:border-box;min-width:0}
+html{background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:500 18px/1.6 Nunito,"Trebuchet MS",sans-serif}
+.in{max-width:1120px;margin:auto;padding:0 32px}
+h1,h2,h3,nav{font-family:"Patrick Hand","Chalkboard SE","Comic Sans MS",cursive;font-weight:400}
+header{background:var(--blue);color:#fff}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:center;padding-top:56px;padding-bottom:56px}
+h1{margin:0;font-size:clamp(64px,9.4vw,124px);line-height:.88}
+nav{display:flex;gap:14px;margin-top:36px;font-size:26px;line-height:1}
+nav a{color:var(--ink);background:#fff;text-decoration:none;padding:13px 28px 15px;border:2px solid var(--ink);border-radius:3px}
+nav a:hover{background:var(--ink);color:#fff}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#fff;padding:18px;border-radius:4px}
+.board i{aspect-ratio:4/5;border:2px solid var(--ink);border-radius:3px}
+.r{background:#c0392b}.g{background:#27ae60}.b{background:#2980b9}.p{background:#9b59b6}.o{background:#e67e22}
+section{padding:60px 0 72px}
+#privacy{background:var(--deep);color:#fff}
+h2{font-size:clamp(44px,5vw,60px);line-height:1;margin:0 0 28px}
+.date{margin:-12px 0 32px}
+.rows{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 44px}
+h3{font-size:27px;line-height:1.15;margin:0}
+.rows p{margin:0;max-width:60ch}
+section a{color:inherit;text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
+section a:hover{text-decoration-thickness:4px}
+a:focus-visible{outline:4px solid #e67e22;outline-offset:4px}
+@media(max-width:760px){
+.in{padding:0 22px}
+header .in{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:32px;padding-bottom:36px}
+h1{font-size:min(19vw,100px)}
+nav{margin-top:24px}
+.board{max-width:340px;width:100%}.board i{aspect-ratio:1}
+section{padding:44px 0 52px}
+.rows{display:block}.rows h3{margin-top:30px}.rows h3:first-child{margin-top:0}.rows p{margin-top:6px}
+}
+</style></head><body>
+<header><div class="in"><div><h1>Colourful Memory</h1>
+<nav><a href="#help">Help</a><a href="#privacy">Privacy</a></nav></div>
+<div class="board" role="img" aria-label="The game board: nine tiles in a square, some of them coloured in"><i class="r"></i><i></i><i class="b"></i><i class="p"></i><i class="g"></i><i></i><i></i><i class="o"></i><i class="r"></i></div></div></header>
+<main>
+<section id="help"><div class="in"><h2>Help</h2><div class="rows">
+<h3>Contact me</h3>
+<p>Email <a href="mailto:support@edallonby.com">support@edallonby.com</a> and tell me which iPhone or iPad you have and what went wrong.</p>
+<h3>How to play</h3>
+<p>Memorise the coloured tiles before they go blank, then put the colours back. Each tap on a tile changes it to the next colour, and after the last colour it goes blank again. When every tile is right, you go up a round. Later rounds have more colours and give you less time to look.</p>
+<h3>Peeking</h3>
+<p>Hold down the hearts at the top to see the pattern again. You get three peeks in each game. Using one clears the tiles you’ve filled in, so you start that round’s pattern again from blank.</p>
+<h3>My score isn’t on the leaderboard</h3>
+<p>The game sends your score when you tap Give Up, so a game you close without giving up isn’t counted. You also need to be signed in to Game Center, which you can do in the Settings app.</p>
+</div></div></section>
+<section id="privacy"><div class="in"><h2>Privacy policy</h2><p class="date">Last updated 29 December 2026</p><div class="rows">
+<h3>What I collect</h3>
+<p>The game has no ads or tracking, and it doesn’t send anything to a server of mine. The only thing it sends anywhere is your score, which goes to Apple’s Game Center if you’re signed in.</p>
+<h3>What’s saved on your device</h3>
+<p>The game saves the highest round you’ve reached. It goes when you delete the game. If you back up your device, it may be in the backup.</p>
+<h3>Game Center</h3>
+<p>If you’re signed in to Game Center, the game sends Apple the round you reached when you give up. Your Game Center nickname and score then appear on the leaderboard, where other players and I can see them. Apple runs Game Center and looks after that information under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>. You can play without signing in, and then no score is sent.</p>
+<h3>What Apple tells me</h3>
+<p>Apple sends me download totals. It also sends me crash reports if you’ve chosen to share those with developers.</p>
+<h3>Changes to this policy</h3>
+<p>If any of this changes, I’ll update this page and the date at the top of the policy.</p>
+</div></div></section>
+</main>
+</body></html>

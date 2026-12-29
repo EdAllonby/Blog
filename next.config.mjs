@@ -25,11 +25,15 @@ const nextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   reactCompiler: true,
   reactStrictMode: true,
-  // Help and privacy page for the Flip-a-Potamus iPhone game. The App Store links to it.
+  // Help and privacy pages for my App Store games. The App Store links to them.
   rewrites: async () => [
     {
       source: "/flip-a-potamus",
       destination: "/flip-a-potamus/index.html",
+    },
+    {
+      source: "/colourful-memory",
+      destination: "/colourful-memory/index.html",
     },
   ],
 };
