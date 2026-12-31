@@ -37,6 +37,7 @@ h2{font-size:clamp(44px,5vw,60px);line-height:1;margin:0 0 28px}
 .rows{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 44px}
 h3{font-size:28px;line-height:1.15;margin:0}
 .rows p{margin:0;max-width:60ch}
+.list{margin:10px 0 14px;padding-left:22px;max-width:60ch}.list li{margin:5px 0}
 .hearts{display:block;margin-top:8px}.hearts svg{width:38px;margin-right:5px;overflow:visible}
 .key{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px 14px;font-size:19px;line-height:1.15}
 .key li{width:92px}
@@ -70,28 +71,52 @@ section+section{margin-top:30px}
 <main>
 <section id="help"><div class="sheet"><h2>Help</h2><div class="rows">
 <h3>Contact me</h3>
-<p>Email <a href="mailto:support@edallonby.com">support@edallonby.com</a> and tell me which iPhone or iPad you have and what went wrong.</p>
+<p>Email <a href="mailto:support@edallonby.com">support@edallonby.com</a> and tell me which iPhone or iPad you have and what went wrong. If the game crashed or ran slowly, open How to Play in the game and look for Export app diagnostics near the bottom. It’s there once iOS has given the game a report, and you can attach the file it saves to your email.</p>
 <h3>How to play</h3>
-<div><p>Memorise the coloured tiles before they go blank, then put the colours back. Each tap on a tile changes it to the next colour, and after the last colour it goes blank again. When every tile is right, you go up a round. Later rounds have more colours and give you less time to look. Each colour has its own shape, and tapping goes through them in this order:</p>
+<div><p>Memorise the coloured tiles before they go blank, then put the colours back. Each tap on a tile changes it to the next colour, and after the last colour it goes blank again. When every tile is right, you go up a round. Later rounds have more colours and give you less time to look. Each colour has its own shape, and tapping goes through them in this order. The star and the half circle arrive sooner in One Second and Daily Nine.</p>
 <ul class="key"><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#r"/></svg></div>Red circle</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#g"/></svg></div>Green triangle</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b"/></svg></div>Blue square</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#p"/></svg></div>Purple star, from round&nbsp;5</li><li><div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#o"/></svg></div>Orange half circle, from round&nbsp;15</li></ul></div>
 <h3>Hearts and the clock<span class="hearts"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#h"/></svg></span></h3>
-<p>You have three hearts in each game, and a time limit for putting each pattern back. A wrong colour costs nothing, but running out of time costs a heart, and then you try the same pattern again from blank. The game ends when time runs out and you have no hearts left.</p>
+<p>You have three hearts in each game, and a time limit for putting each pattern back. A wrong colour costs nothing, and patterns that need more taps than average give you extra time. Running out of time costs a heart, and then you try the same pattern again from blank. The game ends when time runs out and you have no hearts left.</p>
 <h3>Peeking</h3>
 <p>Hold down the peek button, or the hearts at the top, to see the pattern again. A peek costs a heart. When you let go, the tiles you’ve filled in come back and the clock starts again. If you spend your last heart on a peek, the game carries on, but you can’t peek again and it ends if time runs out.</p>
+<h3>Perfect rounds and streaks</h3>
+<p>Win a round without peeking or running out of time and it’s perfect. You can still correct a wrong tile. Three perfect rounds in a row show a star, and every fifth one in a row earns a gold banner. A peek or running out of time ends the streak, even if you go on to win that round.</p>
 <h3>Daily Pattern</h3>
-<p>Everyone gets the same patterns each day, and you get one try, even if you close the game partway through. New patterns arrive at midnight UTC. Play every day to build up a streak. When you finish, you can share your result.</p>
+<p>Everyone gets the same patterns each day, and you get one try, even if you close the game partway through. New patterns arrive at midnight UTC. Play every day to build up a daily streak. When you finish, you can share your result.</p>
+<h3>My Stats</h3>
+<p>Open My Stats on the menu to see your personal bests, your Daily Pattern records and your all-time totals. They cover New Game and Daily Pattern on this device. Practice and More games don’t count.</p>
+<h3>Sticker book</h3>
+<p>There are 16 stickers to earn, and you’ll find them in My Stats. New Game and Daily Pattern count towards most of them, and One Second and Daily Nine have two each of their own. Practice and friend challenges don’t count. When you earn a sticker, the clock stops until you tap Continue.</p>
+<h3>One Second</h3>
+<p>Open More games on the menu to find it. You get one second to memorise each pattern, and a new tile is added each round until all nine are filled. After round 8 you also get less time to put the pattern back. There are no hearts or peeks, and the first time you run out of time ends the run. Your One Second best is kept separately.</p>
+<h3>Daily Nine</h3>
+<p>This is in More games too. Everyone gets the same nine boards each day, with one peek per board. A star means perfect, an eye means you solved it with a peek, and a cross means you missed it. If time runs out, you move on to the next board. If you leave a board after seeing it, it counts as a miss, but you can come back for the rest before midnight UTC. It doesn’t change your Daily Pattern streak.</p>
+<h3>Friend challenges</h3>
+<p>When a New Game ends, choose Challenge a friend to send someone the same patterns. They can open your link, or paste your message or code into Friend challenge in More games. They win by getting past your round. You can retry a challenge or send a rematch. Challenges don’t affect your records or the leaderboards.</p>
 <h3>My score isn’t on the leaderboard</h3>
-<p>The game sends your score when the game ends or you tap Give Up, so a game you close before then isn’t counted. A Daily Pattern has its own leaderboard, and you need to finish it before midnight UTC. You also need to be signed in to Game Center, which you can do in the Settings app.</p>
+<p>The game sends your score when the game ends or you tap Give Up, so a game you close before then isn’t counted. Only New Game and Daily Pattern have leaderboards. Daily Pattern has its own, and you need to finish it before midnight UTC. You also need to be signed in to Game Center, which you can do in the Settings app.</p>
 </div></div></section>
-<section id="privacy"><div class="sheet"><h2>Privacy policy</h2><p class="date">Last updated 29 December 2026</p><div class="rows">
+<section id="privacy"><div class="sheet"><h2>Privacy policy</h2><p class="date">Last updated 31 December 2026</p><div class="rows">
 <h3>What I collect</h3>
-<p>The game has no ads or tracking, and it doesn’t send anything to a server of mine. Your scores go to Apple’s Game Center if you’re signed in, and it sends nothing else unless you share a result.</p>
+<p>The game has no ads, tracking or accounts, and it doesn’t send anything to a server of mine. Your New Game and Daily Pattern scores go to Apple’s Game Center if you’re signed in. Nothing else is sent unless you choose to share it.</p>
 <h3>What’s saved on your device</h3>
-<p>The game saves the highest round you’ve reached and your latest Daily Pattern result: the day, the round you reached, your streak, and your wins, peeks and lost hearts. They go when you delete the game. If you back up your device, they may be in the backup.</p>
+<div><p>The game saves these on your device:</p>
+<ul class="list">
+<li>your personal bests and totals, such as your highest round, longest streaks, games played and rounds won</li>
+<li>your latest Daily Pattern result: the day, the round you reached, your daily streak, and your wins, peeks and lost hearts</li>
+<li>your latest Daily Nine: the day and how you did on each board</li>
+<li>your One Second best</li>
+<li>the stickers you’ve earned</li>
+<li>whether you’ve done the practice round</li>
+<li>short performance and crash summaries, described below</li>
+</ul>
+<p>They go when you delete the game. If you back up your device, they may be in the backup.</p></div>
+<h3>Performance and crash summaries</h3>
+<p>iOS gives the game reports about how well it runs. The game keeps a short summary of them on your device: up to 14 daily summaries and 50 problems, such as crashes and freezes. They hold dates, the game’s build number and measurements such as launch time, time in use, processor time and memory. They don’t hold your game results, anything that identifies your device, or the technical trace of what the game was doing when it crashed. The game never sends them. They only leave your device if you save the file with Export app diagnostics in How to Play and pass it on yourself, or in a backup.</p>
 <h3>Game Center</h3>
-<p>If you’re signed in to Game Center, the game sends Apple the round you reached when a game or a Daily Pattern ends. Your Game Center nickname and score then appear on the leaderboards, where other players and I can see them. Apple runs Game Center and looks after that information under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>. You can play without signing in, and then no score is sent.</p>
-<h3>Sharing a result</h3>
-<p>Your Daily Pattern result is only shared if you tap Share, and it goes through the app you pick. I don’t get a copy.</p>
+<p>If you’re signed in to Game Center, the game sends Apple the round you reached when a New Game or a Daily Pattern ends. Your Game Center nickname and score then appear on the leaderboards, where other players and I can see them. Apple runs Game Center and looks after that information under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>. You can play without signing in, and then no score is sent.</p>
+<h3>Sharing and friend challenges</h3>
+<p>Your Daily Pattern, Daily Nine and One Second results are only shared if you tap Share, and they go through the app you pick. A friend challenge is only sent if you share it too. Its code holds a number that recreates the patterns, and the round you reached. The message around it also gives your best perfect streak and how many times you peeked in that game. You can read it all before you send it, and I don’t get a copy.</p>
 <h3>What Apple tells me</h3>
 <p>Apple sends me download totals. It also sends me crash reports if you’ve chosen to share those with developers.</p>
 <h3>Changes to this policy</h3>
